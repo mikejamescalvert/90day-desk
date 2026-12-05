@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>90-Day Desk — $1M by Mar 4th 2027</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-name">90-DAY DESK</span>
+    <span class="brand-sub" id="brand-sub">$1M by Mar 4th 2027 · Dec 4th → Mar 4th</span>
+  </div>
+  <nav class="nav" id="nav">
+    <button data-view="dashboard" class="active">Dashboard</button>
+    <button data-view="cases">Cases</button>
+    <button data-view="intake">Intake</button>
+    <button data-view="states">States</button>
+    <button data-view="workflows">Workflows</button>
+  </nav>
+  <div class="top-actions">
+    <button id="btn-datafile" title="Connect a JSON file on disk (e.g. files\crm\90day-desk-data.json). Every change auto-saves to it; click again to reload from it. Dot: green = saving to file, amber = changes not yet saved to a file.">
+      Data file<span class="df-dot" id="df-dot"></span>
+    </button>
+    <button id="btn-export" title="Download everything (seed + your changes) as JSON">Export</button>
+    <label class="btn" title="Restore a previous export">Import
+      <input type="file" id="file-import" accept="application/json" hidden>
+    </label>
+    <button id="btn-reset" title="Clear your changes, go back to the seed in data.js">Reset</button>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<footer class="foot">
+  Data: <code>data.js</code> (seed) + your changes in this browser's localStorage, and — if you connect the
+  <b>Data file</b> button — auto-saved to a real JSON file on your disk (gitignored).
+  Export = travel file. Works offline, no server. · Dirty Work, Dec 5th 2026
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
