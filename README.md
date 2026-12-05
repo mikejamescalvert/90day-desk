@@ -3,8 +3,8 @@
 Dec 5th 2026. The working site for the $1M-by-Mar-4th plan. One folder, no server, no build, no dependencies.
 
 **Two ways in, one app, one data file:**
-1. **Hosted (always on):** https://mikejamescalvert.github.io/90day-desk/ — GitHub Pages from the repo `mikejamescalvert/90day-desk`. No server to start; open it in Chrome/Edge on any machine and it's just there. The repo is public (Pages on a *private* repo needs a paid GitHub plan, his is free), so anyone with the URL can see the dashboard — but the on-disk data file stays the private copy: whatever isn't in the seed is never in the repo. If a login wall is wanted in front of the URL, that's a later upgrade (Cloudflare Access, on his own Cloudflare — not yet done).
-2. **Local:** double-click `index.html` (file://) — same app, fully offline.
+1. **Hosted (always on, with login wall):** **https://desk.darkascensionlabs.com/** — the repo `mikejamescalvert/90day-desk` on GitHub Pages, in front of which stands a **Cloudflare Access wall** (free tier, $0, on his own Cloudflare): sign in with **Google — mikejamescalvert@gmail.com only** (Access app "90-Day Desk CRM"; anyone else gets the sign-in page, no new accounts). The subdomain is orange-proxied in his studio zone (CNAME → the Pages site, commit 8531455). No server to start; open it in Chrome/Edge on any machine, sign in once, and it's just there. The repo stays public (Pages on a *private* repo needs a paid GitHub plan, his is free) — the wall is what stands in front of it; the on-disk data file stays the private copy either way (whatever isn't in the seed is never in the repo). Second factor (TOTP/passkey) is a one-toggle upgrade in the app's MFA tab — off for now. The LLC domain (`desk.calvertconsultingllc.com`) is the intended permanent home once filing + NS swap happen — then the Access app's destination just moves.
+2. **Local:** double-click `index.html` (file://) — same app, fully offline, no wall.
 
 Both entry points connect to the same on-disk data file via the **Data file** button (below).
 
