@@ -3,7 +3,7 @@
 Dec 5th 2026. The working site for the $1M-by-Mar-4th plan. One folder, no server, no build, no dependencies.
 
 **Two ways in, one app, one data file:**
-1. **Hosted (always on):** https://mikejamescalvert.github.io/90day-desk/ — GitHub Pages from the private repo `mikejamescalvert/90day-desk` (sign in to GitHub to view; nobody else can see it). No server to start; open in Chrome/Edge and it's there, on any machine you're logged in from.
+1. **Hosted (always on):** https://mikejamescalvert.github.io/90day-desk/ — GitHub Pages from the repo `mikejamescalvert/90day-desk`. No server to start; open it in Chrome/Edge on any machine and it's just there. The repo is public (Pages on a *private* repo needs a paid GitHub plan, his is free), so anyone with the URL can see the dashboard — but the on-disk data file stays the private copy: whatever isn't in the seed is never in the repo. If a login wall is wanted in front of the URL, that's a later upgrade (Cloudflare Access, on his own Cloudflare — not yet done).
 2. **Local:** double-click `index.html` (file://) — same app, fully offline.
 
 Both entry points connect to the same on-disk data file via the **Data file** button (below).
